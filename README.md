@@ -151,7 +151,7 @@ Final submission predictions are the average of the 5 fold models' probabilities
 ## How to Run
 
 ```bash
-git clone https://github.com/<your-username>/smartphone-addiction-prediction.git
+git clone https://github.com/allyyr/smartphone-addiction-prediction.git
 cd smartphone-addiction-prediction
 pip install -r requirements.txt
 ```
